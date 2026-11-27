@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/cover-16x9.jpg" alt="claudeism — Claudeism (3.69) clau·de·ism /ˈklɔːdiːz(ə)m/ noun: computational condition of wildly variable, often inversely proportional, utility." width="100%" />
+</p>
+
 # claudeism
 
 Claudeism (3.69)
